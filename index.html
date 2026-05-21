@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PepperMode Game Catalogue</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">PepperMode</div>
+            <ul class="nav-links">
+                <li><a href="#catalogue">Catalogue</a></li>
+                <li><a href="#requirements">Requirements</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero-content">
+            <p class="label">Games as Cinema • No Commentary</p>
+            <h1>Game Catalogue</h1>
+            <p class="hero-text">
+                A small web catalogue for tracking cinematic game walkthroughs, platforms,
+                genres, and current progress status.
+            </p>
+            <a class="hero-button" href="#catalogue">Explore games</a>
+        </section>
+    </header>
+
+    <main>
+        <section id="requirements" class="section requirements-section">
+            <h2>Project Requirements</h2>
+            <div class="requirements-grid">
+                <article class="requirement-card">
+                    <h3>Functional requirements</h3>
+                    <ul>
+                        <li>Display a catalogue of games.</li>
+                        <li>Show title, genre, platform, status, and rating.</li>
+                        <li>Filter games by progress status.</li>
+                        <li>Search games by title or genre.</li>
+                        <li>Update the visible game counter dynamically.</li>
+                    </ul>
+                </article>
+
+                <article class="requirement-card">
+                    <h3>Non-functional requirements</h3>
+                    <ul>
+                        <li>Semantic HTML structure.</li>
+                        <li>External CSS and JavaScript files.</li>
+                        <li>Responsive layout for desktop and mobile screens.</li>
+                        <li>Clear and minimal visual design.</li>
+                        <li>Interactive JavaScript events that affect page functionality.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="catalogue" class="section catalogue-section">
+            <div class="section-header">
+                <div>
+                    <p class="label">Catalogue</p>
+                    <h2>Tracked Games</h2>
+                </div>
+                <p class="counter" id="gameCounter">0 games shown</p>
+            </div>
+
+            <div class="controls" aria-label="Catalogue controls">
+                <input
+                    id="searchInput"
+                    class="search-input"
+                    type="text"
+                    placeholder="Search by title or genre..."
+                    aria-label="Search games"
+                >
+
+                <div class="filter-buttons" aria-label="Filter by status">
+                    <button class="filter-button active" data-status="all">All</button>
+                    <button class="filter-button" data-status="completed">Completed</button>
+                    <button class="filter-button" data-status="in-progress">In Progress</button>
+                    <button class="filter-button" data-status="planned">Planned</button>
+                </div>
+            </div>
+
+            <div class="game-grid" id="gameGrid">
+                <article class="game-card" data-status="completed" data-title="Ghost of Tsushima" data-genre="Action Adventure Samurai">
+                    <div class="card-top">
+                        <span class="status completed">Completed</span>
+                        <span class="rating">9.5/10</span>
+                    </div>
+                    <h3>Ghost of Tsushima</h3>
+                    <p>A cinematic samurai journey focused on atmosphere, landscapes, and silent storytelling.</p>
+                    <div class="meta">
+                        <span>Genre: Action Adventure</span>
+                        <span>Platform: PlayStation / PC</span>
+                    </div>
+                </article>
+
+                <article class="game-card" data-status="in-progress" data-title="Cyberpunk 2077" data-genre="RPG Sci-Fi Open World">
+                    <div class="card-top">
+                        <span class="status in-progress">In Progress</span>
+                        <span class="rating">9/10</span>
+                    </div>
+                    <h3>Cyberpunk 2077</h3>
+                    <p>A neon city story with strong characters, heavy atmosphere, and multiple endings.</p>
+                    <div class="meta">
+                        <span>Genre: RPG</span>
+                        <span>Platform: PC</span>
+                    </div>
+                </article>
+
+                <article class="game-card" data-status="planned" data-title="Resident Evil Requiem" data-genre="Horror Survival Cinematic">
+                    <div class="card-top">
+                        <span class="status planned">Planned</span>
+                        <span class="rating">Upcoming</span>
+                    </div>
+                    <h3>Resident Evil: Requiem</h3>
+                    <p>A planned horror playlist built around tension, silence, and cinematic pacing.</p>
+                    <div class="meta">
+                        <span>Genre: Survival Horror</span>
+                        <span>Platform: TBA</span>
+                    </div>
+                </article>
+
+                <article class="game-card" data-status="in-progress" data-title="S.T.A.L.K.E.R. 2" data-genre="Shooter Survival Zone">
+                    <div class="card-top">
+                        <span class="status in-progress">In Progress</span>
+                        <span class="rating">8.5/10</span>
+                    </div>
+                    <h3>S.T.A.L.K.E.R. 2</h3>
+                    <p>An atmospheric expedition through the Zone with danger, silence, and survival pressure.</p>
+                    <div class="meta">
+                        <span>Genre: Survival Shooter</span>
+                        <span>Platform: PC / Xbox</span>
+                    </div>
+                </article>
+
+                <article class="game-card" data-status="completed" data-title="Alan Wake 2" data-genre="Psychological Horror Thriller">
+                    <div class="card-top">
+                        <span class="status completed">Completed</span>
+                        <span class="rating">9/10</span>
+                    </div>
+                    <h3>Alan Wake 2</h3>
+                    <p>A dark psychological story where light, fear, and mystery build a strong cinematic mood.</p>
+                    <div class="meta">
+                        <span>Genre: Psychological Horror</span>
+                        <span>Platform: PC / Console</span>
+                    </div>
+                </article>
+
+                <article class="game-card" data-status="planned" data-title="Black Myth Wukong" data-genre="Action RPG Mythology">
+                    <div class="card-top">
+                        <span class="status planned">Planned</span>
+                        <span class="rating">Planned</span>
+                    </div>
+                    <h3>Black Myth: Wukong</h3>
+                    <p>A mythological action journey planned for cinematic combat and boss-focused episodes.</p>
+                    <div class="meta">
+                        <span>Genre: Action RPG</span>
+                        <span>Platform: PC / PlayStation</span>
+                    </div>
+                </article>
+            </div>
+
+            <p class="empty-message hidden" id="emptyMessage">No games found for this filter.</p>
+        </section>
+
+        <section id="about" class="section about-section">
+            <h2>About PepperMode</h2>
+            <p>
+                PepperMode is a gaming catalogue concept focused on cinematic walkthroughs,
+                visual storytelling, atmosphere, characters, and no-commentary presentation.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 PepperMode Game Catalogue. Created as an HTML, CSS, and JavaScript practice page.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
